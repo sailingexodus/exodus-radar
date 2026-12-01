@@ -2,6 +2,8 @@
 
 # Exodus Radar
 
+> **Thank you to all our testers!** The Exodus anchor alarm app is now public: [Google Play](https://play.google.com/store/apps/details?id=net.sailingexodus.marineos) · [App Store](https://apps.apple.com/app/id6828252043) · [Microsoft Store](https://apps.microsoft.com/detail/9P1R0T7VSPTJ) · [Raspberry Pi, Linux, Victron GX](https://sailingexodus.net/anchor-watch)
+
 A full-screen radar display for a Raspberry Pi, drawing a **Raymarine Quantum** radar's own data stream, with AIS targets, an anchor watch, a wind gauge, depth and speed readouts and a rudder bar. It runs on the Pi that already runs OpenPlotter and Signal K aboard SV Exodus, on a plain HDMI screen at the nav station.
 
 This is one boat's working setup, published as-is so you can run it on yours instead of rebuilding it. It is a second opinion, not the ship's radar; navigate on your chartplotter.
